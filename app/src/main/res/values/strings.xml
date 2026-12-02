@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">PDF2Go</string>
+    <string name="scan_document_title">Scan Paper &amp; ID</string>
+    <string name="scan_fab_label">Scan Doc / ID</string>
+    <string name="scan_camera_permission_title">Camera Access Needed</string>
+    <string name="scan_camera_permission_desc">Allow camera access to scan papers, ID cards, driver\'s licenses, and receipts directly into PDFs, or import existing photos from your gallery.</string>
+    <string name="scan_grant_camera">Enable Camera</string>
+    <string name="scan_import_gallery">Import Photo</string>
+    <string name="scan_save_pdf">Save as PDF</string>
+    <string name="scan_extract_ocr">Extract Text (OCR)</string>
+    <string name="scan_view_pdf">View PDF</string>
+    <string name="scan_share_pdf">Share PDF</string>
+    <string name="handwriting_to_typed_title">Handwriting to Typed</string>
+</resources>

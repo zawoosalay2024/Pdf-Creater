@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Document with clean typed lines and magic pen spark -->
+    <path
+        android:fillColor="#6750A4"
+        android:pathData="M14,2H6C4.9,2 4,2.9 4,4v16c0,1.1 0.9,2 2,2h12c1.1,0 2,-0.9 2,-2V8L14,2zM18,20H6V4h7v5h5V20zM8,12h8v1.5H8V12zM8,15h8v1.5H8V15zM8,18h5v1.5H8V18zM16.5,3.5L19,6h-2.5V3.5z"/>
+    <path
+        android:fillColor="#00897B"
+        android:pathData="M10.5,8.5L9.8,10L8.3,10.7L9.8,11.4L10.5,12.9L11.2,11.4L12.7,10.7L11.2,10z"/>
+</vector>

@@ -1,0 +1,6 @@
+{
+  "name": "PDF2Go - PDF Editor & Tools",
+  "description": "All-in-one PDF Editor, Document & ID Scanner (Paper, ID Card, Driver's License, Passport, Receipt), Handwriting-to-Typed Document Converter, Merger, Splitter, Compressor, OCR Text Extraction with Gemini AI, Watermark, and Security tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
